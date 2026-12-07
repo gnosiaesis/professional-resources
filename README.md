@@ -1,8 +1,11 @@
-# professional-resources
-## This is a repository for keeping track of important information related to resume, CV, and career tools for people such as myself that want to travel down a more tech-oriented path...
+# Professional Resources
+## The What: This is a repository including important information related to resume, CV, and career tools 
+### The Who: for people such as myself that want to travel down a more tech-oriented path...
 
 #### The Why:
-I am starting a repository in the form of a resources list that I think will help me and others stay on top of career, resume, etc. 
+I am starting a repository in the form of a resources list that I think will help me (and others) stay on top of career, resume, etc. 
+I think of this file as a quick guide I can go back to if I lose my own bookmarks, or, if I need a way to reframe my approach to building skills and knowledge. 
+There is a lot of information out there on the internet, and one can quickly get overwhelmed or sucked into using platforms or resources that are 'pay to play'. This is my antidote. 
 
 For starters, here are links to: a guide on using Markdown, and, a guide to including your Github profile on a resume:
 
