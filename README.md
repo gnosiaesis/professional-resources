@@ -11,11 +11,11 @@ Link: https://www.hiration.com/blog/github-on-resume/#GitHub-Details-on-Resume
 If you are new to Python or need practice...
 
 Exercism -- a free, top-tier platform for learning Python (and other languages) with an interactive online editor. It allows you to test code in 85 different programming languages, with optional feedback from volunteer mentors. 
-Link: exercism.org
+Link: https://exercism.org
 
 Python Tutor -- you can copy-paste code and visually be guide through how a program executes, line-by-line. 
 [Note: This is also good for students or users of C, C++, Java, and Javascript]
-Link: pythontutor.com
+Link: https://pythontutor.com
 
 For more Data Analysis-leaning paths...
 
