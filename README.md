@@ -9,6 +9,7 @@ For starters, here's a guide on putting Github on a resume!
 Link: https://www.hiration.com/blog/github-on-resume/#GitHub-Details-on-Resume
 
 If you are new to Python or need practice...
+
 Exercism -- a free, top-tier platform for learning Python (and other languages) with an interactive online editor. It allows you to test code in 85 different programming languages, with optional feedback from volunteer mentors. 
 Link: exercism.org
 
@@ -17,6 +18,7 @@ Python Tutor -- you can copy-paste code and visually be guide through how a prog
 Link: pythontutor.com
 
 For more Data Analysis-leaning paths...
+
 Kaggle Learn-- this is a very cool, free resource that features courses on Python, Pandas, and SQL, plus guides on programming, Generative AI, and more...
 Link: https://www.kaggle.com/learn
 
