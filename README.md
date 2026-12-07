@@ -1,4 +1,4 @@
-# professional-resources
+# Professional Resources
 This is a repository for keeping track of important information related to resume, CV, and career tools for people such as myself that want to travel down a more tech-oriented path...
 
 
