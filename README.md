@@ -10,8 +10,10 @@ Link: https://www.hiration.com/blog/github-on-resume/#GitHub-Details-on-Resume
 
 Visual Studio Code -- a free code editor and code testing tool for any programming language that allows you to utilize AI as much or as little as you want. 
 Link: https://code.visualstudio.com/docs/getstarted/what-is-vscode
+
 Google Colab -- a cloud-based tool, (included free if you have the AI bundle), that allows you to test Python code in your browser. 
 Link: https://colab.research.google.com/notebooks/intro.ipynb
+
 Another good option is Project Jupyter, which has similar features to Colab.
 Link: https://jupyter.org/
 
