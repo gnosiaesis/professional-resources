@@ -5,31 +5,41 @@ This is a repository for keeping track of important information related to resum
 Hello!!
 I am starting a repository as kind of a list of resources that I think will help me and others stay on top of career, resume, etc. 
 
-For starters, here's a guide on putting Github on a resume!
-Link: https://www.hiration.com/blog/github-on-resume/#GitHub-Details-on-Resume
+For starters, here are links to: a guide on using Markdown, and, a guide to including your Github profile on a resume:
 
-If you are new to Python or need practice...
+*Markdown Guide: https://github.com/tchapi/markdown-cheatsheet/blob/main/README.md
 
-Exercism -- a free, top-tier platform for learning Python (and other languages) with an interactive online editor. It allows you to test code in 85 different programming languages, with optional feedback from volunteer mentors. 
+*Github Resume Guide: https://www.hiration.com/blog/github-on-resume/#GitHub-Details-on-Resume
+
+#### If you are new to Python or need practice...
+*Exercism -- a free, top-tier platform for learning Python (and other languages) with an interactive online editor. It allows you to test code in 85 different programming languages, with optional feedback from volunteer mentors. 
+
 Link: https://exercism.org
 
-Python Tutor -- you can copy-paste code and visually be guide through how a program executes, line-by-line. 
+*Python Tutor -- you can copy-paste code and visually be guide through how a program executes, line-by-line. 
+
 [Note: This is also good for students or users of C, C++, Java, and Javascript]
+
 Link: https://pythontutor.com
 
-For more Data Analysis-leaning paths...
+#### For more Data Analysis-leaning paths...
+*Kaggle Learn-- this is a very cool, free resource that features courses on Python, Pandas, and SQL, plus guides on programming, Generative AI, and more...
 
-Kaggle Learn-- this is a very cool, free resource that features courses on Python, Pandas, and SQL, plus guides on programming, Generative AI, and more...
 Link: https://www.kaggle.com/learn
 
-Visual Studio Code -- a free code editor and code testing tool for any programming language that allows you to utilize AI as much or as little as you want. 
+*Visual Studio Code -- a free code editor and code testing tool for any programming language that allows you to utilize AI as much or as little as you want. 
+
 Link: https://code.visualstudio.com/docs/getstarted/what-is-vscode
 
-Google Colab -- a cloud-based tool, (included free if you have the AI bundle), that allows you to test Python code in your browser. 
+#### Miscellaneous...
+*Google Colab -- a cloud-based tool, (included free if you have the AI bundle), that allows you to test Python code in your browser. 
+
 Link: https://colab.research.google.com/notebooks/intro.ipynb
 
-Another good option is Project Jupyter, which has similar features to Colab.
+*Another good option is Project Jupyter, which has similar features to Colab.
+
 Link: https://jupyter.org/
 
-Also, I think ORCID is a good thing to sign up for if you plan on publishing any kind of research. It's a free way to ensure your own research is attributed to you, and allows you to better share your findings with colleagues, recruiters, etc. 
-https://orcid.org/register
+*Also, I think ORCID is a good thing to sign up for if you plan on publishing any kind of research. It's a free way to ensure your own research is attributed to you, and allows you to better share your findings with colleagues, recruiters, etc. 
+
+Link: https://orcid.org/register
