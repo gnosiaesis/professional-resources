@@ -38,4 +38,4 @@ The goal is to get to a satisfactory conclusion within 5 turns, (1 turn includin
 
 
 ## Conclusion: 
-Overall, I was more satisfied with Grok 4.1 (Fast Reasoning) in that it gave more thorough information, (even though the cost estimates for the build were a bit more conservative than Google AI Mode's estimates). 
+Overall, I was more satisfied with Grok 4.1 (Fast Reasoning) in that it gave more thorough information, even though the cost estimates for the build were a bit more cautious, (assuming a higher up-front cost than Google AI Mode's estimates). 
