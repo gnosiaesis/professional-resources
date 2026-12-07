@@ -7,7 +7,7 @@ The goal is to get to a satisfactory conclusion within 5 turns, (1 turn includin
 “I want to build my own gaming computer from scratch, with no prior experience. Where should I start, what skills will I need to have, and, approximately, how much money could I expect to spend on materials?” 
 
 
-#### Grok 4.1 (fast, reasoning) AI: 
+#### Grok 4.1 (Fast Reasoning) AI: 
 
 *Summary of the conversation: I input the aforementioned prompt, after which the AI quickly responded with a breakdown of the steps I would need to take, assuring me that a beginner can  put together a computer without much difficulty, as long as they gather the necessary parts first, follow a good tutorial, and handle parts, (especially ones with delicate pins), carefully. Grok 4.1 told me to check the reputation of a retailer and their return policy first before buying, and gave me a good idea of how much money I might spend on the project, (whether it is for a basic gaming computer or for a more advanced one, and how much a monitor and peripherals might cost if I were to need to purchase those brand new as well). 
 
